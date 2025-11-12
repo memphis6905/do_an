@@ -1,0 +1,382 @@
+[
+  {
+    "id": 201,
+    "name": "áo 1",
+    "brand": "Nike",
+    "price": 150000,
+    "oldPrice": 200000,
+    "sold": 1024,
+    "rating": 5,
+    "img": "/images/ao1.jpg"
+  },
+  {
+    "id": 202,
+    "name": "áo 2",
+    "brand": "Adidas",
+    "price": 120000,
+    "oldPrice": 150000,
+    "sold": 850,
+    "rating": 4,
+    "img": "/images/ao2.jpg"
+  },
+  {
+    "id": 203,
+    "name": "áo 3",
+    "brand": "Puma",
+    "price": 550000,
+    "oldPrice": 700000,
+    "sold": 730,
+    "rating": 5,
+    "img": "/images/ao3.jpg"
+  },
+  {
+    "id": 204,
+    "name": "áo 4",
+    "brand": "Mizuno",
+    "price": 600000,
+    "oldPrice": 750000,
+    "sold": 1200,
+    "rating": 5,
+    "img": "/images/ao4.jpg"
+  },
+  {
+    "id": 205,
+    "name": "bag 1",
+    "brand": "Joma",
+    "price": 450000,
+    "oldPrice": 550000,
+    "sold": 900,
+    "rating": 5,
+    "img": "/images/bag1.jpg"
+  },
+  {
+    "id": 206,
+    "name": "bag 2",
+    "brand": "Kamito",
+    "price": 100000,
+    "oldPrice": 130000,
+    "sold": 610,
+    "rating": 4,
+    "img": "/images/bag2.jpg"
+  },
+  {
+    "id": 207,
+    "name": "bag 3",
+    "brand": "Nike",
+    "price": 300000,
+    "oldPrice": 400000,
+    "sold": 1500,
+    "rating": 5,
+    "img": "/images/bag3.jpg"
+  },
+  {
+    "id": 208,
+    "name": "bọc ống đồng 1",
+    "brand": "Adidas",
+    "price": 250000,
+    "oldPrice": 300000,
+    "sold": 450,
+    "rating": 5,
+    "img": "/images/boc_ong_dong1.jpeg"
+  },
+  {
+    "id": 209,
+    "name": "bọc ống đồng 2",
+    "brand": "Puma",
+    "price": 350000,
+    "oldPrice": 450000,
+    "sold": 300,
+    "rating": 4,
+    "img": "/images/boc_ong_dong2.jpg"
+  },
+  {
+    "id": 210,
+    "name": "bọc ống đồng 3",
+    "brand": "Mizuno",
+    "price": 80000,
+    "oldPrice": 100000,
+    "sold": 820,
+    "rating": 5,
+    "img": "/images/boc_ong_dong3.jpg"
+  },
+  {
+    "id": 211,
+    "name": "tất 6",
+    "brand": "Joma",
+    "price": 90000,
+    "oldPrice": 120000,
+    "sold": 110,
+    "rating": 5,
+    "img": "/images/tat6.jpg"
+  },
+  {
+    "id": 212,
+    "name": "bọc ống đồng 5",
+    "brand": "Kamito",
+    "price": 50000,
+    "oldPrice": 70000,
+    "sold": 760,
+    "rating": 5,
+    "img": "/images/boc_ong_dong5.jpg"
+  },
+  {
+    "id": 213,
+    "name": "bọc ống đồng 6",
+    "brand": "Nike",
+    "price": 150000,
+    "oldPrice": 200000,
+    "sold": 1024,
+    "rating": 5,
+    "img": "/images/boc_ong_dong6.jpeg"
+  },
+  {
+    "id": 214,
+    "name": "bọc ống đồng 7",
+    "brand": "Adidas",
+    "price": 120000,
+    "oldPrice": 150000,
+    "sold": 850,
+    "rating": 4,
+    "img": "/images/boc_ong_dong7.jpg"
+  },
+  {
+    "id": 215,
+    "name": "bọc ống đồng 8",
+    "brand": "Puma",
+    "price": 550000,
+    "oldPrice": 700000,
+    "sold": 730,
+    "rating": 5,
+    "img": "/images/boc_ong_dong8.jpg"
+  },
+  {
+    "id": 216,
+    "name": "bọc ống đồng 9",
+    "brand": "Mizuno",
+    "price": 600000,
+    "oldPrice": 750000,
+    "sold": 1200,
+    "rating": 5,
+    "img": "/images/boc_ong_dong9.jpg"
+  },
+  {
+    "id": 217,
+    "name": "bọc ống đồng 10",
+    "brand": "Joma",
+    "price": 450000,
+    "oldPrice": 550000,
+    "sold": 900,
+    "rating": 5,
+    "img": "/images/boc_ong_dong10.jpg"
+  },
+  {
+    "id": 218,
+    "name": "tất 5",
+    "brand": "Kamito",
+    "price": 100000,
+    "oldPrice": 130000,
+    "sold": 610,
+    "rating": 4,
+    "img": "/images/tat5.jpg"
+  },
+  {
+    "id": 219,
+    "name": "bọc ống đồng 12",
+    "brand": "Nike",
+    "price": 300000,
+    "oldPrice": 400000,
+    "sold": 1500,
+    "rating": 5,
+    "img": "/images/boc_ong_dong12.jpg"
+  },
+  {
+    "id": 220,
+    "name": "bọc ống đồng 13",
+    "brand": "Adidas",
+    "price": 250000,
+    "oldPrice": 300000,
+    "sold": 450,
+    "rating": 5,
+    "img": "/images/boc_ong_dong13.jpg"
+  },
+  {
+    "id": 221,
+    "name": "bóng 1",
+    "brand": "Puma",
+    "price": 350000,
+    "oldPrice": 450000,
+    "sold": 300,
+    "rating": 4,
+    "img": "/images/bong1.jpg"
+  },
+  {
+    "id": 222,
+    "name": "bóng 2",
+    "brand": "Mizuno",
+    "price": 80000,
+    "oldPrice": 100000,
+    "sold": 820,
+    "rating": 5,
+    "img": "/images/bong2.jpg"
+  },
+  {
+    "id": 223,
+    "name": "bóng 3",
+    "brand": "Joma",
+    "price": 90000,
+    "oldPrice": 120000,
+    "sold": 110,
+    "rating": 5,
+    "img": "/images/bong3.jpg"
+  },
+  {
+    "id": 224,
+    "name": "tất 7",
+    "brand": "Kamito",
+    "price": 50000,
+    "oldPrice": 70000,
+    "sold": 760,
+    "rating": 5,
+    "img": "/images/tat7.jpg"
+  },
+  {
+    "id": 225,
+    "name": "bóng 5",
+    "brand": "Nike",
+    "price": 150000,
+    "oldPrice": 200000,
+    "sold": 1024,
+    "rating": 5,
+    "img": "/images/bong5.jpg"
+  },
+  {
+    "id": 226,
+    "name": "bóng 6",
+    "brand": "Adidas",
+    "price": 120000,
+    "oldPrice": 150000,
+    "sold": 850,
+    "rating": 4,
+    "img": "/images/bong6.jpg"
+  },
+  {
+    "id": 227,
+    "name": "bóng 7",
+    "brand": "Puma",
+    "price": 550000,
+    "oldPrice": 700000,
+    "sold": 730,
+    "rating": 5,
+    "img": "/images/bong7.jpg"
+  },
+  {
+    "id": 228,
+    "name": "bóng 8",
+    "brand": "Mizuno",
+    "price": 600000,
+    "oldPrice": 750000,
+    "sold": 1200,
+    "rating": 5,
+    "img": "/images/bong8.jpg"
+  },
+  {
+    "id": 229,
+    "name": "bóng 9",
+    "brand": "Joma",
+    "price": 450000,
+    "oldPrice": 550000,
+    "sold": 900,
+    "rating": 5,
+    "img": "/images/bong9.jpg"
+  },
+  {
+    "id": 230,
+    "name": "bóng 10",
+    "brand": "Kamito",
+    "price": 100000,
+    "oldPrice": 130000,
+    "sold": 610,
+    "rating": 4,
+    "img": "/images/bong10.jpg"
+  },
+  {
+    "id": 231,
+    "name": "bóng 11",
+    "brand": "Nike",
+    "price": 300000,
+    "oldPrice": 400000,
+    "sold": 1500,
+    "rating": 5,
+    "img": "/images/bong11.jpg"
+  },
+  {
+    "id": 232,
+    "name": "bóng 12",
+    "brand": "Adidas",
+    "price": 250000,
+    "oldPrice": 300000,
+    "sold": 450,
+    "rating": 5,
+    "img": "/images/bong12.jpg"
+  },
+  {
+    "id": 233,
+    "name": "bóng 13",
+    "brand": "Puma",
+    "price": 350000,
+    "oldPrice": 450000,
+    "sold": 300,
+    "rating": 4,
+    "img": "/images/bong13.jpg"
+  },
+  {
+    "id": 234,
+    "name": "bóng 14",
+    "brand": "Mizuno",
+    "price": 80000,
+    "oldPrice": 100000,
+    "sold": 820,
+    "rating": 5,
+    "img": "/images/bong14.jpg"
+  },
+  {
+    "id": 235,
+    "name": "găng tay",
+    "brand": "Joma",
+    "price": 90000,
+    "oldPrice": 120000,
+    "sold": 110,
+    "rating": 5,
+    "img": "/images/gangtay.png"
+  },
+  {
+    "id": 236,
+    "name": "tất 1",
+    "brand": "Kamito",
+    "price": 50000,
+    "oldPrice": 70000,
+    "sold": 760,
+    "rating": 5,
+    "img": "/images/tat1.jpg"
+  },
+  {
+    "id": 237,
+    "name": "tất 2",
+    "brand": "Nike",
+    "price": 150000,
+    "oldPrice": 200000,
+    "sold": 1024,
+    "rating": 5,
+    "img": "/images/tat2.jpg"
+  },
+  {
+    "id": 238,
+    "name": "tất 3",
+    "brand": "Adidas",
+    "price": 120000,
+    "oldPrice": 150000,
+    "sold": 850,
+    "rating": 4,
+    "img": "/images/tat3.jpeg"
+  }
+]

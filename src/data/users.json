@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1,
+    "fullName": "K-Sport Admin",
+    "phone": "admin",
+    "password": "admin",
+    "address": "123 K-Sport Street",
+    "gender": "male",
+    "dob": "1/1/2000"
+  }
+]
